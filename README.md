@@ -1069,6 +1069,7 @@ _For a more comprehensive/advanced/better categorized/... list of Linux audio so
 
 #### Accounting
 
+- [![Open-Source Software][oss icon]](https://github.com/hanzili/asc842-ifrs16-lease-cli) [ASC842Sheet CLI](https://asc842.hanzilla.co/) - Zero-dependency, offline Node.js CLI and ESM library for FASB ASC 842 and IFRS 16 lease accounting schedules, footnote disclosures, and balanced QBO/Xero/NetSuite journal entries.
 - [![Open-Source Software][oss icon]](https://github.com/Gnucash/) [GnuCash](https://www.gnucash.org/) - GnuCash is a free software accounting program that implements a double-entry bookkeeping system. It was initially aimed at developing capabilities similar to Intuit, Inc.'s Quicken application, but also has features for small business accounting.
 - [![Open-Source Software][oss icon]](https://github.com/simonmichael/hledger) [hledger](https://hledger.org/) - Easy-to-use command-line/curses/web plaintext accounting tool.
 - [![Open-Source Software][oss icon]](https://code.launchpad.net/homebank) [HomeBank](https://homebank.free.fr/en/index.php) - HomeBank is a free software that will assist you to manage your personal accounting.
